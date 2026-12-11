@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StandardScalerModel","timestamp":1796911328142,"sparkVersion":"4.1.3","uid":"StandardScaler_22208834a6f9","paramMap":{"inputCol":"dac_trung_tho","outputCol":"features","withMean":true,"withStd":true},"defaultParamMap":{"outputCol":"StandardScaler_22208834a6f9__output","withMean":false,"withStd":true}}

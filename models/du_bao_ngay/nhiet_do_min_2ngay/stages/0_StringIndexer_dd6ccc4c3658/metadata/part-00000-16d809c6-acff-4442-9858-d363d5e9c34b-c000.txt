@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1796911758748,"sparkVersion":"4.1.3","uid":"StringIndexer_dd6ccc4c3658","paramMap":{"handleInvalid":"keep","inputCol":"city","outputCol":"chi_so_thanh_pho"},"defaultParamMap":{"handleInvalid":"error","outputCol":"StringIndexer_dd6ccc4c3658__output","stringOrderType":"frequencyDesc"}}

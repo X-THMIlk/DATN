@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1796911517756,"sparkVersion":"4.1.3","uid":"OneHotEncoder_a3e7b460d16e","paramMap":{"handleInvalid":"keep","inputCols":["chi_so_thanh_pho"],"outputCols":["vector_thanh_pho"]},"defaultParamMap":{"dropLast":true,"handleInvalid":"error","outputCol":"OneHotEncoder_a3e7b460d16e__output"}}
